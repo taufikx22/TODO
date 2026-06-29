@@ -1,0 +1,23 @@
+# Dependencies
+**/node_modules/
+package-lock.json
+**/package-lock.json
+
+# Production builds
+**/dist/
+**/build/
+
+# IDEs & System files
+.DS_Store
+.idea/
+.vscode/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Local environment & data storage
+.env
+.env.*
+backend/data/todos.json

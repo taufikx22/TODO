@@ -1,0 +1,194 @@
+/* =============================================
+   COMPONENT STYLES — Shared Components
+   ============================================= */
+
+/* ----- Status Badge ----- */
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-ui);
+  font-size: var(--text-xs);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 6px 16px;
+  border: 2px solid var(--mahogany);
+  border-radius: 50px;
+  color: var(--mahogany);
+  background: transparent;
+}
+
+.status-badge.status-finished {
+  background: var(--mahogany);
+  color: var(--cream);
+}
+
+.status-badge.status-reading {
+  border-color: var(--gold-leaf);
+  color: var(--gold-leaf);
+}
+
+.status-badge-stamp {
+  animation: stamp-in 200ms ease-out;
+}
+
+@keyframes stamp-in {
+  from { transform: scale(1.4); opacity: 0; }
+  to   { transform: scale(1);   opacity: 1; }
+}
+
+/* ----- Genre Tag Pill ----- */
+.genre-tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-ui);
+  font-size: var(--text-xs);
+  font-weight: 500;
+  padding: 3px 10px;
+  border-radius: var(--radius-sm);
+  background: var(--warm-white);
+  color: var(--faded-ink);
+  border: 1px solid var(--shadow);
+}
+
+.genre-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+/* ----- Bookmark Tag Chip ----- */
+.bookmark-tag {
+  display: inline-block;
+  font-family: var(--font-ui);
+  font-size: var(--text-xs);
+  font-weight: 500;
+  padding: 3px 8px 5px;
+  background: var(--warm-white);
+  color: var(--faded-ink);
+  border: 1px solid rgba(44, 31, 14, 0.1);
+  clip-path: polygon(0 0, 100% 0, 100% 70%, 50% 100%, 0 70%);
+  line-height: 1.2;
+}
+
+/* ----- Priority Indicator ----- */
+.priority-indicator {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 2px;
+  height: 18px;
+}
+
+.priority-bar {
+  width: 4px;
+  background: var(--shelf-wood);
+  border-radius: 1px;
+}
+
+.priority-bar.bar-1 { height: 6px; }
+.priority-bar.bar-2 { height: 11px; }
+.priority-bar.bar-3 { height: 16px; }
+
+.priority-bar.inactive {
+  background: rgba(44, 31, 14, 0.12);
+}
+
+/* ----- Context Menu ----- */
+.context-menu-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 5000;
+}
+
+.context-menu {
+  position: fixed;
+  z-index: 5001;
+  background: var(--warm-white);
+  border: 1px solid var(--shadow);
+  border-radius: var(--radius-sm);
+  box-shadow: 0 4px 16px var(--shadow);
+  min-width: 180px;
+  padding: 4px 0;
+  font-family: var(--font-ui);
+  font-size: var(--text-sm);
+}
+
+.context-menu-item {
+  display: block;
+  width: 100%;
+  padding: 8px 16px;
+  text-align: left;
+  color: var(--ink);
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-family: var(--font-ui);
+  font-size: var(--text-sm);
+}
+
+.context-menu-item:hover {
+  background: var(--cream);
+}
+
+.context-menu-item.danger {
+  color: var(--mahogany);
+}
+
+.context-menu-divider {
+  height: 1px;
+  background: var(--shadow);
+  margin: 4px 0;
+}
+
+/* ----- Inline Confirm ----- */
+.inline-confirm {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-ui);
+  font-size: var(--text-xs);
+  color: var(--faded-ink);
+}
+
+.inline-confirm-btn {
+  padding: 2px 8px;
+  border-radius: var(--radius-sm);
+  font-size: var(--text-xs);
+  font-weight: 600;
+}
+
+.inline-confirm-btn.yes {
+  background: var(--mahogany);
+  color: var(--cream);
+}
+
+.inline-confirm-btn.no {
+  background: var(--cream);
+  color: var(--faded-ink);
+  border: 1px solid var(--shadow);
+}
+
+/* ----- Loading Spinner ----- */
+.loading-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--space-2xl);
+  min-height: 300px;
+}
+
+.loading-spinner {
+  width: 32px;
+  height: 32px;
+  border: 3px solid var(--shadow);
+  border-top-color: var(--shelf-wood);
+  border-radius: 50%;
+  animation: spin 800ms linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
