@@ -9,22 +9,27 @@ A cozy, literary-themed full-stack todo application designed to look and feel li
 ### The Shelf (Spine View)
 The primary visual experience of the application shows books sitting on real wooden shelves grouped by status, with customizable genres deciding spine colors and overdue books featuring torn page tops.
 
-![The Shelf - Spine View](./documentation/screenshots/shelf_spine_view.png)
+![The Shelf - Spine View](./documentation/screenshots/landing_page.jpg)
 
 ### The Shelf (Card View)
 An alternative view styled as a card catalogue index card, complete with genre badges, index card folds, and vintage rubber completion stamps.
 
-![The Shelf - Card View](./documentation/screenshots/shelf_card_view.png)
+![The Shelf - Card View](./documentation/screenshots/sticky_note_view.jpg)
 
-### Add/Edit Book envelope modal
+### Add Book envelope modal
 Styled as a library envelope card where users select title, multiple genres via checkboxes, spine thickness (priority), due date (return by), tags, and marginalia notes.
 
-![Add Book Envelope Modal](./documentation/screenshots/add_book_modal.png)
+![Add Book Envelope Modal](./documentation/screenshots/adding_book.jpg)
+
+### Edit details modal
+An options flow letting users update all selected book parameters seamlessly.
+
+![Edit Details Modal](./documentation/screenshots/edit_details.jpg)
 
 ### The Book Spread (Single Book Page)
 A dual-page open book layout. The left page lists the metadata details (genre, priority, return by, status stamps), while the right page holds ruled paper for marginalia notes supporting inline double-click editing.
 
-![The Book Detail Page](./documentation/screenshots/book_detail_page.png)
+![The Book Detail Page](./documentation/screenshots/book_notes_updates.png)
 
 ---
 
@@ -95,10 +100,11 @@ graph TD
 │   └── package.json
 ├── documentation/
 │   ├── screenshots/
-│   │   ├── add_book_modal.png
-│   │   ├── book_detail_page.png
-│   │   ├── shelf_card_view.png
-│   │   └── shelf_spine_view.png
+│   │   ├── adding_book.jpg
+│   │   ├── book_notes_updates.png
+│   │   ├── edit_details.jpg
+│   │   ├── landing_page.jpg
+│   │   └── sticky_note_view.jpg
 │   ├── API.md                  # API endpoints documentation
 │   ├── DESIGN.md               # Visual palette & tokens
 │   ├── FEATURES.md             # Functional breakdown
